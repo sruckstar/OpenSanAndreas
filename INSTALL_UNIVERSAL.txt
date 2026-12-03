@@ -1,0 +1,45 @@
+Open San Andreas · GTA San Andreas 1.0 US · PC
+
+Русский
+
+Закройте игру и выберите один загрузчик для OSA. При обновлении перенесите
+прежнюю папку OSA за пределы каталогов модов и распакуйте новую целиком.
+Отключите вторую копию OSA, если она установлена через другой загрузчик.
+
+ModLoader
+Скопируйте OSA и .data в modloader, объединив .data с существующей папкой.
+Проверьте путь modloader\.data\plugins\gta3\OSA.Packages.dll.
+Если установлен Proper Fixes, скопируйте также Proper Fixes + OSA.
+Чтобы отключить интерьер, перенесите его папку из OSA за пределы modloader.
+Чтобы вернуть интерьер, восстановите папку под прежним именем. Так же можно
+выбрать отдельные дома внутри Burglary. Перезапустите игру после изменений.
+
+LC Engine
+Скопируйте из этого же архива только OSA в каталог модов LC. При стандартной
+настройке путь получится lcmods\OSA\OSA.generated\loader.txt, а файл
+OSAScripts.asi окажется в lcmods\OSA. В lcmods.ini рядом с gta_sa.exe
+проверьте folder в секции [mods]. Если значение пустое, укажите folder=lcmods.
+Если указан другой каталог, скопируйте OSA туда. LC читает набор интерьеров,
+выбранный при сборке архива. Для смены набора распакуйте соответствующий ZIP
+в свежую папку OSA. Для перехода между загрузчиками также возьмите OSA из ZIP.
+
+English
+
+Close the game and choose one loader for OSA. When upgrading, move the previous
+OSA directory outside all mod directories before extracting the new copy.
+Disable any other copy of OSA in the other loader.
+
+Mod Loader
+Copy OSA and .data into modloader, merging .data with the existing directory.
+Check modloader\.data\plugins\gta3\OSA.Packages.dll. With Proper Fixes
+installed, also copy Proper Fixes + OSA. Move a building folder from OSA to
+outside modloader to disable it, or restore its original name and location
+to enable it. Individual houses in Burglary work the same way. Restart GTA.
+
+LC Engine
+Copy only OSA from this archive into LC's mods directory. The usual paths are
+lcmods\OSA\OSA.generated\loader.txt and lcmods\OSA\OSAScripts.asi.
+Check folder under [mods] in lcmods.ini next to gta_sa.exe. If empty, set
+folder=lcmods. If already configured, use that directory. LC loads the
+selection included when the archive was built. To change that selection or
+switch loaders, start with a fresh OSA folder extracted from the appropriate ZIP.
